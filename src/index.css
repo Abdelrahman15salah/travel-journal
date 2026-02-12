@@ -78,7 +78,8 @@ article.journal-entry .main-image {
 
 .info-container span.country {
   text-transform: uppercase;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
+  font-weight: bolder;
   margin-right: 12px;
 }
 
